@@ -1,0 +1,10 @@
+projetos/**/*.mp4
+projetos/**/entrada/
+*.mov
+*.MOV
+*.MP4
+*.wav
+*.mp3
+*-folha.jpg
+__pycache__/
+.env
