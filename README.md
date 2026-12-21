@@ -5,7 +5,7 @@ Você não precisa saber programar. Este kit ensina a IA a editar do jeito que a
 
 ## Começar (uma vez só)
 
-1. **Baixe o kit:** nesta página, botão verde **Code** > **Download ZIP**. Extraia numa pasta fácil, como `Documentos`.
+1. **Baixe o kit:** [clique aqui para baixar](https://github.com/matheeusfagundees-bot/kit-editor-de-video/releases/latest/download/kit-editor-de-video.zip). Extraia numa pasta fácil, como `Documentos`.
 2. **Instale o Claude:** baixe o aplicativo em https://claude.com/download e entre na sua conta. O Claude Code precisa de um plano pago.
 3. **Abra o kit:** no aplicativo, entre em **Code** e escolha a pasta que você extraiu.
 4. **Mande esta mensagem:**
